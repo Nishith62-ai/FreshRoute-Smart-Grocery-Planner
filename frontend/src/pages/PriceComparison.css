@@ -1,0 +1,157 @@
+
+.comparison-page {
+  width: 100%;
+}
+
+.comparison-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.comparison-heading h2 {
+  margin: 0;
+}
+
+.comparison-heading p {
+  color: #849087;
+  font-size: 13px;
+}
+
+.comparison-count {
+  color: #287044;
+  background: #eaf5ec;
+  padding: 9px 13px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.comparison-summary {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: white;
+  border: 1px solid #e5ebe6;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 22px;
+}
+
+.summary-icon {
+  background: #eaf5ec;
+  color: #287044;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.comparison-summary p {
+  color: #849087;
+  font-size: 13px;
+  margin: 0;
+}
+
+.comparison-summary h2 {
+  margin: 5px 0;
+}
+
+.comparison-summary small {
+  color: #a16b20;
+}
+
+.comparison-filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.comparison-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  background: white;
+  border: 1px solid #dfe8e1;
+  border-radius: 8px;
+  padding: 0 12px;
+}
+
+.comparison-search input {
+  width: 100%;
+  border: none;
+  outline: none;
+  padding: 13px 0;
+}
+
+.comparison-filters select {
+  padding: 12px;
+  border: 1px solid #dfe8e1;
+  border-radius: 8px;
+  background: white;
+}
+
+.sample-notice {
+  background: #fff8e8;
+  color: #8a611b;
+  padding: 12px 15px;
+  border-radius: 8px;
+  font-size: 12px;
+  margin-bottom: 18px;
+}
+
+.comparison-table-wrapper {
+  overflow-x: auto;
+  background: white;
+  border: 1px solid #e5ebe6;
+  border-radius: 12px;
+}
+
+.comparison-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.comparison-table th,
+.comparison-table td {
+  padding: 16px;
+  border-bottom: 1px solid #edf0ed;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.comparison-table th {
+  background: #f7faf7;
+  color: #65736a;
+}
+
+.comparison-price {
+  color: #287044;
+  font-weight: 700;
+}
+
+.availability {
+  padding: 5px 9px;
+  border-radius: 20px;
+  font-size: 11px;
+}
+
+.available {
+  background: #eaf5ec;
+  color: #287044;
+}
+
+.unavailable {
+  background: #fdecec;
+  color: #b42318;
+}
+
+.comparison-error {
+  color: #b42318;
+}
+
+@media (max-width: 600px) {
+  .comparison-filters {
+    flex-direction: column;
+  }
+}
